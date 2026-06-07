@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title> 
+    <style>
+        *{
+            margin: 0PX;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: sans-serif;
+
+        }
+        .main{
+            width: 100%;
+            height: 100vh;
+            background-color: black;
+        }
+        .overlay{
+            display: flex;
+            flex-direction: column;
+        }
+       .tittle{
+        font-size: 2.5rem;
+        color: white;
+        text-align: center;
+        margin-top: 10px;
+       }
+       .col{
+        width: 1000px;
+        margin: 10px auto;
+        display: flex;
+        justify-content: center;
+        color: white;
+        padding: 10px;
+       }
+       input{
+        height: 50px;
+        width:60% ;
+        background-color: azure;
+        border-color: transparent;
+        border-radius: 5px;
+        text-align: center;
+        font-size: 20px;
+
+       }
+       .col div{
+        width: 250px;
+        text-align: center;
+       }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="overlay">
+            <div class="tittle">We Are Coming Soon</div>
+            <div class="tittle" id="end-date">8 oct 2022 9:00pm</div>
+        </div>
+        <div class="col">
+            <div>
+                <input type="text" name="" id="" readonly value="0">
+                <br>
+                <label for="">Days</label>
+            </div>
+            <div>
+                <input type="text" name="" id="" readonly value="0">
+                <br>
+                <label for="">Hours</label>
+            </div>
+            <div>
+                <input type="text" name="" id="" readonly value="0">
+                <br>
+                <label for="">Minutes</label>
+            </div>
+            <div>
+                <input type="text" name="" id="" readonly value="0">
+                <br>
+                <label for="">Seconds</label>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script>
+    const endDate = "08 Oct 2025 10:00pm"
+    document.getElementById("end-date").innerHTML = endDate;
+    function clock(){
+        const end =new Date(endDate)
+        const now = new Date()
+        console.log(end,now);
+    }
+    clock()
+</script>
+</html>
